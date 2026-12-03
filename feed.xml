@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Thursday, December 3, 2026</title>
+      <description>Covering: AlphaSignal &lt;briefing@alphasignal.ai&gt;, Axios Mobility &lt;mobility@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, Axios Markets &lt;markets@axios.com&gt;, The Adrienne Arsht Latin America Center &lt;aalac@atlanticcouncil.org&gt;, Axios Energy &lt;energy@axios.com&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 06:35:09 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-03</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-03.m4a" type="audio/mp4" length="1988715"/>
+    </item>
+    <item>
       <title>Commercial Digest — Wednesday, December 2, 2026</title>
       <description>Covering: StrictlyVC &lt;connie@strictlyvc.com&gt;, AlphaSignal &lt;news@alphasignal.ai&gt;, Axios Defense &lt;defense@axios.com&gt;, Axios Cybersecurity &lt;cyber@axios.com&gt;, Axios Future of Energy &lt;energy@axios.com&gt;, Prior Labs Team &lt;hello@priorlabs.ai&gt;, Think at London Business School &lt;think@news.london.edu&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
       <pubDate>Wed, 02 Dec 2026 06:45:39 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Tue, 06 Oct 2026 06:39:20 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-06</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-06.m4a" type="audio/mp4" length="2815339"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Monday, October 5, 2026</title>
-      <description>Covering: "European Stability Initiative (ESI)" &lt;newsletter@esiweb.org&gt;, Alex Isenstadt &lt;alex.isenstadt@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, "Hemma R. Lomax, Ph.D via LinkedIn" &lt;newsletters-noreply@linkedin.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;</description>
-      <pubDate>Mon, 05 Oct 2026 06:39:44 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-05</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-05.m4a" type="audio/mp4" length="3000140"/>
     </item>
   </channel>
 </rss>
