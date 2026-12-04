@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Friday, December 4, 2026</title>
+      <description>Covering: AC Intel &lt;editor@atlanticcouncil.org&gt;, Nathan Bomey &lt;nathan.bomey@axios.com&gt;, UkraineAlert &lt;ukrainealert@atlanticcouncil.org&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, Axios Energy &lt;energy@axios.com&gt;, TLDR IT &lt;dan@tldrnewsletter.com&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 06:41:30 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-04</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-04.m4a" type="audio/mp4" length="2338964"/>
+    </item>
+    <item>
       <title>Commercial Digest — Thursday, December 3, 2026</title>
       <description>Covering: AlphaSignal &lt;briefing@alphasignal.ai&gt;, Axios Mobility &lt;mobility@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, Axios Markets &lt;markets@axios.com&gt;, The Adrienne Arsht Latin America Center &lt;aalac@atlanticcouncil.org&gt;, Axios Energy &lt;energy@axios.com&gt;</description>
       <pubDate>Thu, 03 Dec 2026 06:35:09 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Wed, 07 Oct 2026 06:45:51 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-07</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-07.m4a" type="audio/mp4" length="3378101"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Tuesday, October 6, 2026</title>
-      <description>Covering: TLDR Fintech &lt;dan@tldrnewsletter.com&gt;, a16z &lt;a16z@substack.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;, Software Synthesis by Akash Bajwa &lt;akashbajwa@substack.com&gt;, Understanding AI &lt;understandingai@substack.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, Scaling Europe &lt;scaling-europe@mail.beehiiv.com&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;</description>
-      <pubDate>Tue, 06 Oct 2026 06:39:20 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-06</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-06.m4a" type="audio/mp4" length="2815339"/>
     </item>
   </channel>
 </rss>
