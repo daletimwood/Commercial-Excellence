@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Monday, December 7, 2026</title>
+      <description>Covering: Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Esteban Kolsky &lt;theboard@constellationr.com&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 06:37:15 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-07</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-07.m4a" type="audio/mp4" length="1213191"/>
+    </item>
+    <item>
       <title>Commercial Digest — Sunday, December 6, 2026</title>
       <description>Covering: StrictlyVC &lt;connie@strictlyvc.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Marc Caputo &lt;marc.caputo@axios.com&gt;, Courtenay Brown &lt;courtenay.brown@axios.com&gt;</description>
       <pubDate>Sun, 06 Dec 2026 06:23:50 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 10 Oct 2026 06:48:20 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-10</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-10.m4a" type="audio/mp4" length="3513365"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Friday, October 9, 2026</title>
-      <description>Covering: Newcomer &lt;newcomer@substack.com&gt;, Derek Thompson &lt;derekthompson@substack.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, Axios Defense &lt;defense@axios.com&gt;, Andreessen Horowitz via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;</description>
-      <pubDate>Fri, 09 Oct 2026 06:45:24 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-09</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-09.m4a" type="audio/mp4" length="3624619"/>
     </item>
   </channel>
 </rss>
