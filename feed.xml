@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Wednesday, December 9, 2026</title>
+      <description>Covering: TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, TLDR IT &lt;dan@tldrnewsletter.com&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Flipboard &lt;editorialstaff@flipboard.com&gt;, Axios Energy &lt;energy@axios.com&gt;, Axios AI+ &lt;ai.plus@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Nigel Walsh via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 06:51:19 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-09</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-09.m4a" type="audio/mp4" length="1889425"/>
+    </item>
+    <item>
       <title>Commercial Digest — Monday, December 7, 2026</title>
       <description>Covering: Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Esteban Kolsky &lt;theboard@constellationr.com&gt;</description>
       <pubDate>Mon, 07 Dec 2026 06:37:15 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 10 Oct 2026 10:45:00 +0100</pubDate>
       <guid isPermaLink="false">newsletter-special-sequoia-agi-2026-10-10</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/special-2026-10-10-sequoia-agi.m4a" type="audio/mp4" length="4245068"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Saturday, October 10, 2026</title>
-      <description>Covering: Newcomer &lt;newcomer@substack.com&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, Mike Allen &lt;mike@axios.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Flipboard &lt;editorialstaff@flipboard.com&gt;, a16z &lt;a16z@substack.com&gt;, Barak Ravid &lt;barak.ravid@axios.com&gt;</description>
-      <pubDate>Sat, 10 Oct 2026 06:48:20 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-10</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-10.m4a" type="audio/mp4" length="3513365"/>
     </item>
   </channel>
 </rss>
