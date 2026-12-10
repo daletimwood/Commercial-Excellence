@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Thursday, December 10, 2026</title>
+      <description>Covering: The Adrienne Arsht National Security Resilience Initiative &lt;aansri@atlanticcouncil.org&gt;, Andreessen Horowitz via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, Axios Markets &lt;markets@axios.com&gt;, TLDR Hardware &lt;dan@tldrnewsletter.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Axios Energy &lt;energy@axios.com&gt;, The Adrienne Arsht Latin America Center and Caribbean Initiative &lt;aalac@atlanticcouncil.org&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 06:44:57 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-10</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-10.m4a" type="audio/mp4" length="1536454"/>
+    </item>
+    <item>
       <title>Commercial Digest — Wednesday, December 9, 2026</title>
       <description>Covering: TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, TLDR IT &lt;dan@tldrnewsletter.com&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Flipboard &lt;editorialstaff@flipboard.com&gt;, Axios Energy &lt;energy@axios.com&gt;, Axios AI+ &lt;ai.plus@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Nigel Walsh via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;</description>
       <pubDate>Wed, 09 Dec 2026 06:51:19 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sun, 11 Oct 2026 06:38:14 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-11</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-11.m4a" type="audio/mp4" length="3434158"/>
-    </item>
-    <item>
-      <title>Special Episode — Sequoia: AGI Has Arrived. Now What?, Saturday, October 10, 2026</title>
-      <description>Sequoia's January "This is AGI" essay, read against Pat Grady's September investor briefing: services markets, the diffusion gap, labs in your accounts, four-month reinvention and frothy valuations.</description>
-      <pubDate>Sat, 10 Oct 2026 10:45:00 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-special-sequoia-agi-2026-10-10</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/special-2026-10-10-sequoia-agi.m4a" type="audio/mp4" length="4245068"/>
     </item>
   </channel>
 </rss>
