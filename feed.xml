@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Saturday, December 12, 2026</title>
+      <description>Covering: TLDR IT &lt;dan@tldrnewsletter.com&gt;, Axios Energy &lt;energy@axios.com&gt;, The Scowcroft Center for Strategy and Security &lt;scowcroftcenter@atlanticcouncil.org&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Axios Markets &lt;markets@axios.com&gt;, Kirsten at TechCrunch Mobility &lt;newsletters@techcrunch.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 06:46:34 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-12</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-12.m4a" type="audio/mp4" length="2251148"/>
+    </item>
+    <item>
       <title>Commercial Digest — Friday, December 11, 2026</title>
       <description>Covering: AC Intel &lt;editor@atlanticcouncil.org&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, Axios &lt;newsdesk@axios.com&gt;, Fred Kempe &lt;inflectionpoints@atlanticcouncil.org&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Axios Markets &lt;markets@axios.com&gt;</description>
       <pubDate>Fri, 11 Dec 2026 06:42:33 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Mon, 12 Oct 2026 06:26:00 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-12</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-12.m4a" type="audio/mp4" length="1699959"/>
-    </item>
-    <item>
-      <title>Special Episode — Every Action Earns Authority, Sunday, October 11, 2026</title>
-      <description>Esteban Kolsky's case for earned authority in enterprise AI agents, tested against the research, and why no one can price autonomy until someone prices a human approval.</description>
-      <pubDate>Sun, 11 Oct 2026 16:45:00 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-special-earned-authority-2026-10-11</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/special-2026-10-11-earned-authority.m4a" type="audio/mp4" length="3786746"/>
     </item>
   </channel>
 </rss>
