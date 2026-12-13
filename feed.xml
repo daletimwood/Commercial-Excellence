@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Sunday, December 13, 2026</title>
+      <description>Covering: Axios Energy &lt;energy@axios.com&gt;, Raspberry Pi Weekly &lt;weekly@raspberrypi.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, The Batch @ DeepLearning.AI &lt;thebatch@deeplearning.ai&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, TLDR Hardware &lt;dan@tldrnewsletter.com&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 06:29:05 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-13</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-13.m4a" type="audio/mp4" length="2012874"/>
+    </item>
+    <item>
       <title>Commercial Digest — Saturday, December 12, 2026</title>
       <description>Covering: TLDR IT &lt;dan@tldrnewsletter.com&gt;, Axios Energy &lt;energy@axios.com&gt;, The Scowcroft Center for Strategy and Security &lt;scowcroftcenter@atlanticcouncil.org&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Axios Markets &lt;markets@axios.com&gt;, Kirsten at TechCrunch Mobility &lt;newsletters@techcrunch.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;</description>
       <pubDate>Sat, 12 Dec 2026 06:46:34 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Tue, 13 Oct 2026 06:45:23 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-13</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-13.m4a" type="audio/mp4" length="4364360"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Monday, October 12, 2026</title>
-      <description>Covering: Esteban Kolsky &lt;theboard@constellationr.com&gt;, "Clarity (Hiive)" &lt;noreply@app.hiive.com&gt;, Mike Allen &lt;mike@axios.com&gt;, "Hemma R. Lomax, Ph.D via LinkedIn" &lt;newsletters-noreply@linkedin.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, Barak Ravid &lt;barak.ravid@axios.com&gt;, The Economist on Substack &lt;theeconomistoffthecharts@substack.com&gt;</description>
-      <pubDate>Mon, 12 Oct 2026 06:26:00 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-12</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-12.m4a" type="audio/mp4" length="1699959"/>
     </item>
   </channel>
 </rss>
