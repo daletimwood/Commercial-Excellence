@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Saturday, December 19, 2026</title>
+      <description>Covering: Mike Allen &lt;mike@axios.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, The Batch @ DeepLearning.AI &lt;thebatch@deeplearning.ai&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Fred Kempe &lt;inflectionpoints@atlanticcouncil.org&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, Axios &lt;newsdesk@axios.com&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 06:39:24 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-19</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-19.m4a" type="audio/mp4" length="2108943"/>
+    </item>
+    <item>
       <title>Commercial Digest — Friday, December 18, 2026</title>
       <description>Covering: timwood@mail.instinct.com, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, TLDR Fintech &lt;dan@tldrnewsletter.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, Andreessen Horowitz via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, The Adrienne Arsht Latin America Center and Caribbean Initiative &lt;aalac@atlanticcouncil.org&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, Europe Gulf Alert &lt;europegulfalert@atlanticcouncil.org&gt;</description>
       <pubDate>Fri, 18 Dec 2026 06:48:27 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Mon, 19 Oct 2026 06:28:02 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-19</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-19.m4a" type="audio/mp4" length="2012115"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Sunday, October 18, 2026</title>
-      <description>Covering: StrictlyVC &lt;connie@strictlyvc.com&gt;, Kirsten at TechCrunch Mobility &lt;newsletters@techcrunch.com&gt;, "Axios AI+" &lt;ai.plus@axios.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, Fred Kempe &lt;inflectionpoints@atlanticcouncil.org&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;, TLDR Hardware &lt;dan@tldrnewsletter.com&gt;, Axios Energy &lt;energy@axios.com&gt;</description>
-      <pubDate>Sun, 18 Oct 2026 06:40:23 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-18</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-18.m4a" type="audio/mp4" length="2486069"/>
     </item>
   </channel>
 </rss>
