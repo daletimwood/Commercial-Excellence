@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Sunday, December 20, 2026</title>
+      <description>Covering: StrictlyVC &lt;connie@strictlyvc.com&gt;, timwood@mail.instinct.com, Ollama &lt;hello@ollama.com&gt;, Mike Allen &lt;mike@axios.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, Kirsten at TechCrunch Mobility &lt;newsletters@techcrunch.com&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;</description>
+      <pubDate>Sun, 20 Dec 2026 15:33:08 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-20</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-20.m4a" type="audio/mp4" length="2222477"/>
+    </item>
+    <item>
       <title>Commercial Digest — Saturday, December 19, 2026</title>
       <description>Covering: Mike Allen &lt;mike@axios.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, The Batch @ DeepLearning.AI &lt;thebatch@deeplearning.ai&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Fred Kempe &lt;inflectionpoints@atlanticcouncil.org&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, Axios &lt;newsdesk@axios.com&gt;</description>
       <pubDate>Sat, 19 Dec 2026 06:39:24 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Tue, 20 Oct 2026 06:36:45 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-20</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-20.m4a" type="audio/mp4" length="1926823"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Monday, October 19, 2026</title>
-      <description>Covering: "Hemma R. Lomax, Ph.D via LinkedIn" &lt;newsletters-noreply@linkedin.com&gt;, "Clarity (Hiive)" &lt;opportunities@mail.hiive.com&gt;, "Clarity (Hiive)" &lt;noreply@app.hiive.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;</description>
-      <pubDate>Mon, 19 Oct 2026 06:28:02 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-19</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-19.m4a" type="audio/mp4" length="2012115"/>
     </item>
   </channel>
 </rss>
