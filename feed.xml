@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Thursday, December 24, 2026</title>
+      <description>Covering: timwood@mail.instinct.com, Dan Primack &lt;dan@axios.com&gt;, Axios Markets &lt;markets@axios.com&gt;, Axios AI+ &lt;ai.plus@axios.com&gt;, TLDR Hardware &lt;dan@tldrnewsletter.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, AC PowerPlay &lt;energy@atlanticcouncil.org&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 06:41:27 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-24</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-24.m4a" type="audio/mp4" length="2134527"/>
+    </item>
+    <item>
       <title>Commercial Digest — Wednesday, December 23, 2026</title>
       <description>Covering: Axios Closer &lt;closer@axios.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Scaling Europe &lt;scaling-europe@mail.beehiiv.com&gt;, Termius News &lt;no-reply@news.termius.com&gt;, AVEVA via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, TLDR IT &lt;dan@tldrnewsletter.com&gt;, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
       <pubDate>Wed, 23 Dec 2026 06:44:06 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 24 Oct 2026 06:40:11 +0100</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-24</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-24.m4a" type="audio/mp4" length="2897174"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Friday, October 23, 2026</title>
-      <description>Covering: Mike Allen &lt;mike@axios.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, Fred Kempe &lt;inflectionpoints@atlanticcouncil.org&gt;, TLDR Fintech &lt;dan@tldrnewsletter.com&gt;, "Axios AI+" &lt;ai.plus@axios.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, a16z &lt;a16z@substack.com&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 06:41:12 +0100</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-23</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-23.m4a" type="audio/mp4" length="2502474"/>
     </item>
   </channel>
 </rss>
