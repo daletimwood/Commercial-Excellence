@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Saturday, December 26, 2026</title>
+      <description>Covering: timwood@mail.instinct.com, Mike Allen &lt;mike@axios.com&gt;, William Mortenson &lt;fpcenter@atlanticcouncil.org&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 06:16:19 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-26</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-26.m4a" type="audio/mp4" length="1578349"/>
+    </item>
+    <item>
       <title>Commercial Digest — Friday, December 25, 2026</title>
       <description>Covering: AlphaSignal &lt;briefing@alphasignal.ai&gt;, timwood@mail.instinct.com, Clarity (Hiive) &lt;opportunities@mail.clarity.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, Axios Energy &lt;energy@axios.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Amos Bar Joseph &lt;swan-ai@mail.beehiiv.com&gt;</description>
       <pubDate>Fri, 25 Dec 2026 06:36:40 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Mon, 26 Oct 2026 06:33:12 +0000</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-26</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-26.m4a" type="audio/mp4" length="3066965"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Sunday, October 25, 2026</title>
-      <description>Covering: Tomas Pueyo from Uncharted Territories &lt;unchartedterritories@substack.com&gt;, Marc Caputo &lt;marc.caputo@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, TLDR Hardware &lt;dan@tldrnewsletter.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;, Good Better Best by PricingSaaS &lt;goodbetterbest@mail.beehiiv.com&gt;, Axios Closer &lt;closer@axios.com&gt;, The Economist on Substack &lt;theeconomistoffthecharts@substack.com&gt;</description>
-      <pubDate>Sun, 25 Oct 2026 08:17:31 +0000</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-25</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-25.m4a" type="audio/mp4" length="3696545"/>
     </item>
   </channel>
 </rss>
