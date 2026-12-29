@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Tuesday, December 29, 2026</title>
+      <description>Covering: Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Anthony Vicino &lt;av@anthonyvicino.com&gt;, The Batch @ DeepLearning.AI &lt;thebatch@deeplearning.ai&gt;, timwood@mail.instinct.com, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Atlantic Council editors &lt;editor@atlanticcouncil.org&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 06:28:38 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-29</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-29.m4a" type="audio/mp4" length="1990551"/>
+    </item>
+    <item>
       <title>Commercial Digest — Monday, December 28, 2026</title>
       <description>Covering: timwood@mail.instinct.com, Alex Isenstadt &lt;alex.isenstadt@axios.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Anthony Vicino &lt;av@anthonyvicino.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Dan Primack &lt;dan@axios.com&gt;, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;</description>
       <pubDate>Mon, 28 Dec 2026 06:17:44 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Wed, 28 Oct 2026 06:36:37 +0000</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-28</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-28.m4a" type="audio/mp4" length="3502230"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Tuesday, October 27, 2026</title>
-      <description>Covering: "Axios AI+" &lt;ai.plus@axios.com&gt;, Mike Allen &lt;mike@axios.com&gt;, TLDR Hardware &lt;dan@tldrnewsletter.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Axios Energy &lt;energy@axios.com&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, Dan Primack &lt;dan@axios.com&gt;</description>
-      <pubDate>Tue, 27 Oct 2026 06:39:21 +0000</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-27</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-27.m4a" type="audio/mp4" length="3412849"/>
     </item>
   </channel>
 </rss>
