@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Wednesday, December 30, 2026</title>
+      <description>Covering: AlphaSignal &lt;briefing@alphasignal.ai&gt;, timwood@mail.instinct.com, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Andrew Solender &lt;andrew.solender@axios.com&gt;, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 06:32:04 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-30</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-30.m4a" type="audio/mp4" length="2962868"/>
+    </item>
+    <item>
       <title>Commercial Digest — Tuesday, December 29, 2026</title>
       <description>Covering: Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Anthony Vicino &lt;av@anthonyvicino.com&gt;, The Batch @ DeepLearning.AI &lt;thebatch@deeplearning.ai&gt;, timwood@mail.instinct.com, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Atlantic Council editors &lt;editor@atlanticcouncil.org&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
       <pubDate>Tue, 29 Dec 2026 06:28:38 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Thu, 29 Oct 2026 06:36:16 +0000</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-29</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-29.m4a" type="audio/mp4" length="2868187"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Wednesday, October 28, 2026</title>
-      <description>Covering: a16z &lt;a16z@substack.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, Mike Allen &lt;mike@axios.com&gt;, Aircall via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, UkraineAlert &lt;ukrainealert@atlanticcouncil.org&gt;, AVEVA via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Axios Cybersecurity &lt;cyber@axios.com&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 06:36:37 +0000</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-28</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-28.m4a" type="audio/mp4" length="3502230"/>
     </item>
   </channel>
 </rss>
