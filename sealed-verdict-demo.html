@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sealed Verdict: Assume the Keys Get Cracked</title>
 <meta name="claude:search" content="A concept demo of a fictional product that proves a payload passed a rule without showing the payload. The reader can break parts of the design and see which guarantees survive. Zero trust, zero knowledge proofs, threshold signing and blockchain commitments.">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--ink:#16150f;--ground:#fff;--mid:#f4f5f6;--rule:#dcdde0;--muted:#5c5e63;--accent:#c47d2a;--lt:#fdf6ec;--ok:#2f7a4a;--bad:#b3362c}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#f3f4f6;--ground:#111214;--mid:#1a1c20;--rule:#2d3036;--muted:#a1a5ad;--accent:#d99440;--lt:#292218;--ok:#6cc08b;--bad:#ee7b70}}
@@ -18,19 +18,24 @@ body{background:var(--ground);color:var(--ink);font:400 16px/1.65 Inter,-apple-s
 .w{max-width:960px;margin:0 auto;padding:0 1.25rem}
 nav{position:sticky;top:0;background:var(--ground);border-bottom:1px solid var(--rule);z-index:2}
 nav .w{display:flex;gap:1rem;align-items:center;justify-content:space-between;min-height:56px;flex-wrap:wrap}
-nav b{font:600 1.2rem 'Barlow Condensed',sans-serif;letter-spacing:.04em;text-transform:uppercase}
+nav b{font:500 1.2rem 'Barlow Condensed',sans-serif;letter-spacing:.04em;text-transform:uppercase}
 nav a{color:var(--muted);text-decoration:none;font-size:.85rem;margin-right:.9rem}
 button{font:inherit;color:inherit;background:none;border:1px solid var(--rule);border-radius:4px;padding:.45rem .8rem;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 section{padding:3.5rem 0;border-bottom:1px solid var(--rule)}
-h1,h2{font-family:'Barlow Condensed',sans-serif;font-weight:600;line-height:1.05;text-transform:uppercase}
+h1,h2{font-family:'Barlow Condensed',sans-serif;font-weight:400;line-height:1.05;text-transform:uppercase}
 h1{font-size:clamp(2.6rem,9vw,5rem)}h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:1rem}
 .k{color:var(--accent);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.5rem}
 p{max-width:64ch;margin-bottom:1rem}.m{color:var(--muted);font-size:.9rem}
+#theme{display:inline-flex;vertical-align:middle;padding:.45rem}
+#theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#theme .sun{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #theme .sun{display:block}:root:not([data-theme=light]) #theme .moon{display:none}}
+:root[data-theme=dark] #theme .sun{display:block}:root[data-theme=dark] #theme .moon{display:none}
 </style>
 </head>
 <body>
-<nav><div class="w"><b>Sealed Verdict</b><div><a href="#flow">Flow</a><a href="#break">Break it</a><a href="#limits">Limits</a><button id="theme" type="button">Theme</button></div></div></nav>
+<nav><div class="w"><b>Sealed Verdict</b><div><a href="#flow">Flow</a><a href="#break">Break it</a><a href="#limits">Limits</a><button id="theme" type="button" aria-label="Switch between light and dark"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div></div></nav>
 
 <section><div class="w">
 <div class="k">Concept demo · fictional product</div>
