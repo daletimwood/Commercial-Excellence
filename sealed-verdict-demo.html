@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sealed Verdict: Assume the Keys Get Cracked</title>
+<meta name="claude:search" content="A concept demo of a fictional product that proves a payload passed a rule without showing the payload. The reader can break parts of the design and see which guarantees survive. Zero trust, zero knowledge proofs, threshold signing and blockchain commitments.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#16150f;--ground:#fff;--mid:#f4f5f6;--rule:#dcdde0;--muted:#5c5e63;--accent:#c47d2a;--lt:#fdf6ec;--ok:#2f7a4a;--bad:#b3362c}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#f3f4f6;--ground:#111214;--mid:#1a1c20;--rule:#2d3036;--muted:#a1a5ad;--accent:#d99440;--lt:#292218;--ok:#6cc08b;--bad:#ee7b70}}
+:root[data-theme=dark]{color-scheme:dark;--ink:#f3f4f6;--ground:#111214;--mid:#1a1c20;--rule:#2d3036;--muted:#a1a5ad;--accent:#d99440;--lt:#292218;--ok:#6cc08b;--bad:#ee7b70}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ground);color:var(--ink);font:400 16px/1.65 Inter,-apple-system,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.w{max-width:960px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;background:var(--ground);border-bottom:1px solid var(--rule);z-index:2}
+nav .w{display:flex;gap:1rem;align-items:center;justify-content:space-between;min-height:56px;flex-wrap:wrap}
+nav b{font:600 1.2rem 'Barlow Condensed',sans-serif;letter-spacing:.04em;text-transform:uppercase}
+nav a{color:var(--muted);text-decoration:none;font-size:.85rem;margin-right:.9rem}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--rule);border-radius:4px;padding:.45rem .8rem;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section{padding:3.5rem 0;border-bottom:1px solid var(--rule)}
+h1,h2{font-family:'Barlow Condensed',sans-serif;font-weight:600;line-height:1.05;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,9vw,5rem)}h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:1rem}
+.k{color:var(--accent);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.5rem}
+p{max-width:64ch;margin-bottom:1rem}.m{color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Sealed Verdict</b><div><a href="#flow">Flow</a><a href="#break">Break it</a><a href="#limits">Limits</a><button id="theme" type="button">Theme</button></div></div></nav>
+
+<section><div class="w">
+<div class="k">Concept demo · fictional product</div>
+<h1>Assume the keys<br>get cracked.</h1>
+<p style="margin-top:1.25rem">A scan is assessed in one place and relied on in another. Can the second party trust the verdict without seeing the image, even after part of the security has failed?</p>
+</div></section>
+
+<section><div class="w">
+<div class="k">01 · Problem</div>
+<h2>Share the verdict, not the payload</h2>
+<p>Detection increasingly combines hardware, software and algorithms from different suppliers. Today a second party either receives the image or takes the sender's word for the result.</p>
+<p>Sealed Verdict starts by proving that a result fits an agreed category, such as "assessed under rule set 4, result cleared", while the image stays with those entitled to see it.</p>
+<p>The goal is to show which approved algorithm produced the result. Proving that mathematically is much harder, so the nearer step is a signed attestation from the scanner. An attestation is only as good as the scanner's own keys and software.</p>
+</div></section>
+
+<style>
+ol.flow{list-style:none;counter-reset:s}
+ol.flow li{counter-increment:s;border:1px solid var(--rule);border-left:3px solid var(--accent);padding:.8rem 1rem;margin-bottom:1.4rem;position:relative}
+ol.flow li:not(:last-child)::after{content:"↓";position:absolute;left:1rem;bottom:-1.45rem;color:var(--muted)}
+ol.flow strong::before{content:counter(s) ". "}
+ol.flow span{display:block;color:var(--muted);font-size:.9rem}
+</style>
+<section id="flow"><div class="w">
+<div class="k">02 · Flow</div>
+<h2>Seven steps, built to lose a key</h2>
+<ol class="flow">
+<li><strong>Define the category off-chain</strong><span>Identity and intended use are checked against a published schema.</span></li>
+<li><strong>Commit to the payload</strong><span>A salted hash, so nobody can guess the payload by hashing likely values.</span></li>
+<li><strong>Prove the category</strong><span>A zero knowledge proof that this committed payload satisfies category C under schema S. The commitment sits inside the proof, so proof and payload cannot be swapped. A hash-based proof system, chosen with a quantum attacker in mind.</span></li>
+<li><strong>Threshold sign proof and commitment</strong><span>Several parties sign together. No one party ever holds the whole key.</span></li>
+<li><strong>Write to a shared tamper-evident record, then rotate</strong><span>A blockchain is one way to build it. No payload, no identity. Each entry names the next key in advance, and retired keys are refused.</span></li>
+<li><strong>Deliver off-chain</strong><span>The counterparty receives payload and salt over an authenticated, quantum-resistant channel.</span></li>
+<li><strong>Verify</strong><span>They check the signature and proof, then recompute the commitment from what arrived.</span></li>
+</ol>
+</div></section>
+
+<style>
+.picks{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}
+.picks button[aria-pressed=true]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.row{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--rule)}
+.row b{font-weight:500}.st{font-weight:600;white-space:nowrap}
+.H{color:var(--ok)}.W{color:var(--accent)}.F{color:var(--bad)}.N{color:var(--muted)}
+#why{background:var(--lt);padding:1rem;margin-top:1.25rem}#why p{margin:0 0 .5rem}
+</style>
+<section id="break"><div class="w">
+<div class="k">03 · Break it</div>
+<h2>What survives the breach?</h2>
+<p>Choose what the attacker has. Combine as many as you like.</p>
+<div class="picks" id="picks"></div>
+<div id="out" aria-live="polite"></div>
+<div id="why"></div>
+<p class="m" style="margin-top:.75rem">An illustration of the design logic. It is not a security analysis or a test of a working system.</p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.two div{background:var(--mid);padding:1.25rem}.two ul{padding-left:1.1rem}
+</style>
+<section><div class="w">
+<div class="k">04 · Doctrine</div>
+<h2>Enforced or advisory?</h2>
+<p>Every control gets one test: does it still hold when the component it relies on is hostile?</p>
+<div class="two">
+<div><h3>Enforced</h3><ul><li>Threshold held on separate systems</li><li>Retired keys refused by the verifier</li><li>Payload never written to the shared record</li><li>Commitment checked by the recipient</li></ul></div>
+<div><h3>Advisory only</h3><ul><li>"Operators must not copy payloads"</li><li>"Keys should be rotated regularly"</li><li>"The model is told to use approved rules"</li><li>Any dashboard that reports on itself</li></ul></div>
+</div>
+</div></section>
+
+<section id="limits"><div class="w">
+<div class="k">05 · Limits</div>
+<h2>What this does not prove</h2>
+<p><strong>Not truth.</strong> A false input that fits the category passes every check. Trust in the sensor, the capture and the person still has to come from somewhere else.</p>
+<p><strong>Not intent.</strong> A proof can show stated properties of a payload. It cannot show why someone sent it.</p>
+<p><strong>Not ready off the shelf.</strong> Post-quantum signature standards exist, but threshold versions of them are still maturing. Proving what a large AI model did remains expensive; proving a rule check over its output is far cheaper. So this design does not yet prove which algorithm ran.</p>
+<p><strong>Not private for ever.</strong> Anything delivered can be copied by whoever receives it, and recorded traffic can be kept until someone can read it.</p>
+</div></section>
+
+<section style="border:0"><div class="w">
+<div class="k">The question</div>
+<p>As more suppliers' algorithms sit behind one screen, which verdicts could you still prove if one key were broken?</p>
+</div></section>
+
+<script>
+const G=["Payload stays private","Payload is unaltered","Signed by authorised parties","Payload fits the category","Payload is true"];
+const B=[
+["One signer's share","HHHHN","Below the threshold, one share signs nothing."],
+["Current signing key","HHFHN","New signatures can be forged until the key is replaced. A forger still needs a valid proof, and earlier entries stay put."],
+["A retired key","HHHHN","This holds only because the verifier refuses retired keys and the shared record fixes the order of entries."],
+["Delivery traffic","FHHHN","If recorded traffic is ever decrypted, the payload is exposed. The shared record reveals nothing extra."],
+["Proof system","HHHWN","The proof can no longer be relied on. The recipient holds the payload and can re-check it; outside observers cannot."],
+["Hash function","HFHWN","The commitment no longer pins down one payload, and the proof is tied to the commitment."],
+["False input at source","HHHHN","Every check passes. The design protects the record of a claim, not the truth of it."]];
+const L={H:"Holds",W:"Weakened",F:"Fails",N:"Never covered"},R="NHWF",on=new Set();
+function draw(){
+ out.innerHTML=G.map((g,i)=>{let s=i==4?"N":"H";on.forEach(b=>{const c=B[b][1][i];if(R.indexOf(c)>R.indexOf(s))s=c});return `<div class="row"><b>${g}</b><span class="st ${s}">${L[s]}</span></div>`}).join("");
+ why.innerHTML=on.size?[...on].map(b=>`<p><strong>${B[b][0]}:</strong> ${B[b][2]}</p>`).join(""):"<p>Nothing broken yet. Note that one line is already uncovered.</p>";
+}
+B.forEach((b,i)=>{const e=document.createElement("button");e.type="button";e.textContent=b[0];e.setAttribute("aria-pressed","false");e.onclick=()=>{on.has(i)?on.delete(i):on.add(i);e.setAttribute("aria-pressed",on.has(i));draw()};picks.appendChild(e)});
+draw();
+theme.onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=d?"light":"dark"};
+</script>
+</body>
+</html>
