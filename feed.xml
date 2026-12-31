@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Thursday, December 31, 2026</title>
+      <description>Covering: AC Intel &lt;editor@atlanticcouncil.org&gt;, Clay from Confluence.VC &lt;confluencevcweekly@mail.beehiiv.com&gt;, Utila &lt;utila@mail.beehiiv.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Mike Allen &lt;mike@axios.com&gt;, timwood@mail.instinct.com, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Hemma R. Lomax, Ph.D via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 06:41:13 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2026-12-31</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-12-31.m4a" type="audio/mp4" length="1748785"/>
+    </item>
+    <item>
       <title>Commercial Digest — Wednesday, December 30, 2026</title>
       <description>Covering: AlphaSignal &lt;briefing@alphasignal.ai&gt;, timwood@mail.instinct.com, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Andrew Solender &lt;andrew.solender@axios.com&gt;, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, Mike Allen &lt;mike@axios.com&gt;</description>
       <pubDate>Wed, 30 Dec 2026 06:32:04 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Fri, 30 Oct 2026 06:34:45 +0000</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-30</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-30.m4a" type="audio/mp4" length="1402408"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Thursday, October 29, 2026</title>
-      <description>Covering: a16z &lt;a16z@substack.com&gt;, Andreessen Horowitz via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, "Linas from Linas's Newsletter" &lt;linas@substack.com&gt;, Prior Labs &lt;hello@priorlabs.ai&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;, AC Intel &lt;editor@atlanticcouncil.org&gt;, Dan Primack &lt;dan@axios.com&gt;, Atlantic Council editors &lt;editor@atlanticcouncil.org&gt;</description>
-      <pubDate>Thu, 29 Oct 2026 06:36:16 +0000</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-29</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-29.m4a" type="audio/mp4" length="2868187"/>
     </item>
   </channel>
 </rss>
