@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Friday, January 1, 2027</title>
+      <description>Covering: Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AC Europe Center &lt;europecenter@atlanticcouncil.org&gt;, Elgar Weijtmans via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, Mike Allen &lt;mike@axios.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Romy Abu-Fadel &lt;rabufadel@atlanticcouncil.org&gt;, timwood@mail.instinct.com</description>
+      <pubDate>Fri, 01 Jan 2027 06:27:49 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2027-01-01</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2027-01-01.m4a" type="audio/mp4" length="2024532"/>
+    </item>
+    <item>
       <title>Commercial Digest — Thursday, December 31, 2026</title>
       <description>Covering: AC Intel &lt;editor@atlanticcouncil.org&gt;, Clay from Confluence.VC &lt;confluencevcweekly@mail.beehiiv.com&gt;, Utila &lt;utila@mail.beehiiv.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Mike Allen &lt;mike@axios.com&gt;, timwood@mail.instinct.com, Forward Future (Matthew Berman) &lt;astro@forwardfuture.ai&gt;, Hemma R. Lomax, Ph.D via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;</description>
       <pubDate>Thu, 31 Dec 2026 06:41:13 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 31 Oct 2026 06:35:21 +0000</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-10-31</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-31.m4a" type="audio/mp4" length="2148725"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Friday, October 30, 2026</title>
-      <description>Covering: Ollama &lt;hello@ollama.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, "Forward Future (Matthew Berman)" &lt;astro@forwardfuture.ai&gt;, Mike Allen &lt;mike@axios.com&gt;, Newcomer &lt;newcomer@substack.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;, TLDR IT &lt;dan@tldrnewsletter.com&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 06:34:45 +0000</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-30</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-30.m4a" type="audio/mp4" length="1402408"/>
     </item>
   </channel>
 </rss>
