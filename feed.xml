@@ -11,6 +11,13 @@
     <itunes:category text="Technology"/>
     <itunes:category text="News"/>
     <item>
+      <title>Commercial Digest — Saturday, January 2, 2027</title>
+      <description>Covering: Mike Allen &lt;mike@axios.com&gt;, Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;</description>
+      <pubDate>Sat, 02 Jan 2027 06:27:55 +0000</pubDate>
+      <guid isPermaLink="false">newsletter-digest-2027-01-02</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2027-01-02.m4a" type="audio/mp4" length="1781391"/>
+    </item>
+    <item>
       <title>Commercial Digest — Friday, January 1, 2027</title>
       <description>Covering: Clarity (Hiive) &lt;noreply@app.hiive.com&gt;, AC Europe Center &lt;europecenter@atlanticcouncil.org&gt;, Elgar Weijtmans via LinkedIn &lt;newsletters-noreply@linkedin.com&gt;, Mike Allen &lt;mike@axios.com&gt;, AlphaSignal &lt;briefing@alphasignal.ai&gt;, Romy Abu-Fadel &lt;rabufadel@atlanticcouncil.org&gt;, timwood@mail.instinct.com</description>
       <pubDate>Fri, 01 Jan 2027 06:27:49 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sun, 01 Nov 2026 06:34:02 +0000</pubDate>
       <guid isPermaLink="false">newsletter-digest-2026-11-01</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-11-01.m4a" type="audio/mp4" length="3185559"/>
-    </item>
-    <item>
-      <title>Commercial Digest — Saturday, October 31, 2026</title>
-      <description>Covering: AlphaSignal &lt;news@alphasignal.ai&gt;, Kirsten at TechCrunch Mobility &lt;newsletters@techcrunch.com&gt;, Heather Cox Richardson from Letters from an American &lt;heathercoxrichardson@substack.com&gt;, TLDR Crypto &lt;dan@tldrnewsletter.com&gt;, Caixin Global &lt;caixinglobal.team@102113822.mailchimpapp.com&gt;, Jessie Yin &lt;geoeconomics@atlanticcouncil.org&gt;, Newcomer &lt;newcomer@substack.com&gt;, StrictlyVC &lt;connie@strictlyvc.com&gt;</description>
-      <pubDate>Sat, 31 Oct 2026 06:35:21 +0000</pubDate>
-      <guid isPermaLink="false">newsletter-digest-2026-10-31</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/newsletter/episodes/digest-2026-10-31.m4a" type="audio/mp4" length="2148725"/>
     </item>
   </channel>
 </rss>
